@@ -39,28 +39,28 @@ LSPosed 模块，作用域只有抖音。核心不是"屏蔽广告"，而是**�
 
 把三星那套侧边触控板搬到小米。方向是对的，但卡在了系统手势这道墙上——边缘滑动优先级太高，第三方拿不到。文章里写了卡在哪里、试过哪些绕法。
 
-- 版本 0.2
+- 版本 0.3
 - 文章：[边触：把三星的单手操作搬到小米，卡在了系统手势这道墙上](https://www.z7ui.cn/edgepad/)
 - 源码：[github.com/z7ui/edgepad](https://github.com/z7ui/edgepad)
-- 下载：[edgepad-0.2.apk](https://www.z7ui.cn/d/edgepad-0.2)
+- 下载：[edgepad-0.3.apk](https://www.z7ui.cn/d/edgepad-0.3)
 
 ## 规则树 RuleTree · 可视化的「如果…则…否则」
 
 把条件判断做成能存下来、能复用、能嵌套的东西。适合"充电时且连了公司 WiFi 就静音"这类组合条件，比系统自带的自动化更接近写代码的思路，但不需要写代码。
 
-- 版本 0.12
+- 版本 0.13
 - 文章：[规则树：把「如果……则……否则」做成能存下来的东西](https://www.z7ui.cn/ruletree/)
 - 源码：[github.com/z7ui/ruletree](https://github.com/z7ui/ruletree)
-- 下载：[ruletree-0.12.apk](https://www.z7ui.cn/d/ruletree-0.12)
+- 下载：[ruletree-0.13.apk](https://www.z7ui.cn/d/ruletree-0.13)
 
 ## 定时快捷 RoutineX · 到点自己把事做了
 
 定时拉起指定 App 的快捷方式（比如签到）。和普通定时任务的区别是它会**校验结果**：拉起成功不等于事情做完，所以要回到界面确认"今天签没签"，三态记账（成功/失败/未确认），不把未知当成功。
 
-- 版本 1.4
+- 版本 1.5
 - 文章：[定时快捷 RoutineX：让小米到点自己把签到点掉](https://www.z7ui.cn/routinex/)
 - 源码：[github.com/z7ui/routinex](https://github.com/z7ui/routinex)
-- 下载：[routinex-1.4.apk](https://www.z7ui.cn/d/routinex-1.4)
+- 下载：[routinex-1.5.apk](https://www.z7ui.cn/d/routinex-1.5)
 
 ## 幕布 Curtain · 一层可调的黑
 
