@@ -185,13 +185,18 @@ def main() -> int:
 
     source = args.file.read_text(encoding="utf-8")
     title = args.title
+    body = source
     if title is None:
-        for line in source.splitlines():
+        # 第一行的 "# 标题" 拿来当 post_title；这一行必须从正文里剔掉，
+        # 否则主题渲染 post_title 一次、正文 h1 又一次，页面上会出现两个标题。
+        lines = source.splitlines()
+        for idx, line in enumerate(lines):
             if line.startswith("# "):
                 title = line[2:].strip()
+                body = "\n".join(lines[idx + 1:]).lstrip("\n")
                 break
     title = title or args.file.stem
-    content = markdown_to_html(source)
+    content = markdown_to_html(body)
 
     if args.dry_run:
         target = args.file.with_suffix(".html")
