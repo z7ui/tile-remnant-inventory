@@ -66,28 +66,28 @@ LSPosed 模块，作用域只有抖音。核心不是"屏蔽广告"，而是**�
 
 模仿三星幕布和游戏助推器的触控保护：一层透明度可调的黑盖住屏幕，设备照常运行。OLED 挂机省电、防止游戏更新时锁屏、夜里看视频不刺眼都能用。
 
-- 版本 1.7
+- 版本 1.8
 - 文章：[幕布 Curtain：把屏幕调暗到只剩一层黑，设备照常运行](https://www.z7ui.cn/curtain/)
 - 源码：[github.com/z7ui/Curtain](https://github.com/z7ui/Curtain)
-- 下载：[Curtain-1.7.apk](https://www.z7ui.cn/d/Curtain-1.7)
+- 下载：[Curtain-1.8.apk](https://www.z7ui.cn/d/Curtain-1.8)
 
 ## PIN 滑动输入 · HyperOS 版
 
 把 Flyme 那种「按住不放、划过即输入」搬到 HyperOS 锁屏。普通 LSPosed 模块，作用域只有 SystemUI，单点输入不受影响——想输单个数字照样点。
 
-- 版本 1.2
+- 版本 1.3
 - 文章：[PIN 滑动输入：让 HyperOS 的锁屏支持 Flyme 那种「划过即输入」](https://www.z7ui.cn/pinswipe-hyperos/)
 - 源码：[github.com/z7ui/PinSwipe](https://github.com/z7ui/PinSwipe)
-- 下载：[PinSwipe-1.2.apk](https://www.z7ui.cn/d/PinSwipe-1.2)
+- 下载：[PinSwipe-1.3.apk](https://www.z7ui.cn/d/PinSwipe-1.3)
 
 ## PIN 滑动输入 for Galaxy · 三星版
 
 同一套思路搬到三星 One UI，S25 Ultra 实测。和上面是两个独立项目，**同一台机器只能装一个**，装错了不会崩，但只认自己那套键盘几何。
 
-- 版本 1.1
+- 版本 1.2
 - 文章：[PIN 滑动输入 for Galaxy：三星 One UI 也支持按住不松手、划过即输入](https://www.z7ui.cn/pinswipe-galaxy/)
 - 源码：[github.com/z7ui/PinSwipeForGalaxy](https://github.com/z7ui/PinSwipeForGalaxy)
-- 下载：[PinSwipeForGalaxy-1.1.apk](https://www.z7ui.cn/d/PinSwipeForGalaxy-1.1)
+- 下载：[PinSwipeForGalaxy-1.2.apk](https://www.z7ui.cn/d/PinSwipeForGalaxy-1.2)
 
 ## 一点说明
 
